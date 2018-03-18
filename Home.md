@@ -25,7 +25,7 @@
 
 ### ローカル環境でやること
 
-1. サンプルスクリプトをダウンロードします
+1. サンプルスクリプトを[リリースページ](https://github.com/microzeny/faucet-script/releases)からダウンロードします
 1. libs/config.php を開きサーバーに準備したデータベースの情報を入力します
 1. admin_username, admin_password を好きな値に変更してください
 1. FTPでスクリプトを一式サーバーにアップロードします
