@@ -1,5 +1,3 @@
-# BitZenyの簡単faucetをはじめよう
-
 [micorzeny faucet](https://faucet.microzeny.com/)を使うことで、BitZenyを送金する仕組みを自前で作らなくてもBitZenyのfaucetをはじめることができます。
 
 このページでは、サンプルスクリプトの設置と設定を行うだけでできる簡単なfaucetの作り方を解説します。
